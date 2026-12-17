@@ -1,49 +1,36 @@
 {
-  "name": "Luca's 2026 Wrapped",
-  "short_name": "2026 Wrapped",
-  "description": "Il 2026 di Luca Bianchi in KPI che nessuno ha chiesto.",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "lang": "it",
+  "name": "Luca’s 2026 Wrapped",
+  "short_name": "2026 Wrapped",
+  "description": "Il 2026 di Luca Bianchi. 1.095 caffè, 14 agenti AI e un pulsante da spostare di due pixel.",
   "background_color": "#ffde38",
   "theme_color": "#ffde38",
-  "orientation": "portrait",
-  "scope": "/",
-  "lang": "it",
+  "categories": [
+    "entertainment",
+    "lifestyle"
+  ],
   "icons": [
     {
-      "src": "/favicon.svg",
-      "type": "image/svg+xml",
-      "sizes": "any"
-    },
-    {
-      "src": "/favicon-16.png",
-      "type": "image/png",
-      "sizes": "16x16"
-    },
-    {
-      "src": "/favicon-32.png",
-      "type": "image/png",
-      "sizes": "32x32"
-    },
-    {
       "src": "/icon-192.png",
-      "type": "image/png",
       "sizes": "192x192",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "/icon-512.png",
-      "type": "image/png",
       "sizes": "512x512",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "sizes": "180x180"
+      "purpose": "maskable"
     }
-  ],
-  "categories": ["entertainment", "lifestyle"],
-  "screenshots": [],
-  "shortcuts": []
+  ]
 }

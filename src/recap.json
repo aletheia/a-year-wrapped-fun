@@ -1,0 +1,680 @@
+{
+  "app": {
+    "firstName": "Luca",
+    "lastName": "Bianchi",
+    "brand": "Wrapped",
+    "cover": "{firstName}’s",
+    "shortName": "{year} {brand}",
+    "icon": "/favicon.svg",
+    "socialImage": "/wrapped-2026.png",
+    "description": {
+      "it": "Il {year} di {fullName}. 1.095 caffè, 14 agenti AI e un pulsante da spostare di due pixel.",
+      "en": "{fullName}’s {year}. 1,095 coffees, 14 AI agents and a button that needed moving two pixels."
+    },
+    "theme": {"ink": "#100e0b", "cream": "#fff3d9", "pink": "#ff80a8", "background": "#ffde38"},
+    "defaultLanguage": "en",
+    "notes": [262, 330, 392, 523, 440, 392, 330, 294, 392, 523],
+    "socialAlt": {
+      "it": "{firstName}’s {brand} {year}, un computer sullo skateboard con un caffè",
+      "en": "{firstName}’s {brand} {year}, a computer on a skateboard holding a coffee"
+    }
+  },
+  "editions": [
+    {
+      "year": 2026,
+      "slides": [
+        {
+          "id": "inizio",
+          "title": "{cover} {year} {brand}",
+          "art": "skate",
+          "color": "#ffde38",
+          "joke": {
+            "it": "Il mio anno, un «ci metto 5 minuti» alla volta.",
+            "en": "My year, one “this’ll take five minutes” at a time."
+          }
+        },
+        {
+          "id": "caffe",
+          "title": {"it": "Avvio del sistema", "en": "System startup"},
+          "art": "coffee",
+          "color": "#a7e7c7",
+          "value": 1095,
+          "unit": {"it": "caffè bevuti", "en": "coffees down"},
+          "joke": {
+            "it": "Ho scoperto lo specialty coffee. Ora bevo un caffè migliore. Prima sentivo solo l’ansia, adesso anche note di pesca e bergamotto.",
+            "en": "I got into specialty coffee. My coffee’s better now. I used to taste just anxiety. Now I get hints of peach and bergamot, too."
+          },
+          "rows": [
+            [365, {"it": "Prima di aprire il portatile", "en": "Before opening my laptop"}],
+            [730, {"it": "Dopo aver visto cosa c’era dentro", "en": "After seeing what was on it"}]
+          ]
+        },
+        {
+          "id": "vibe-coding",
+          "title": {"it": "Vibe coding", "en": "Vibe coding"},
+          "art": "click",
+          "color": "#ffabc7",
+          "value": 2,
+          "unit": {"it": "pixel verso destra", "en": "pixels to the right"},
+          "joke": {
+            "it": "A gennaio ho chiesto all’AI di spostare un pulsante. «Ci metto 5 minuti», ho detto. Non ho specificato di quale mese.",
+            "en": "In January I asked AI to move a button. “Give me five minutes,” I said. I never said which month."
+          },
+          "rows": [
+            [1, {"it": "Prompt iniziale", "en": "Original prompt"}],
+            [386, {"it": "File modificati", "en": "Files changed"}],
+            [1, {"it": "Pulsante ancora a sinistra", "en": "Button still on the left"}]
+          ]
+        },
+        {
+          "id": "agenti",
+          "title": {"it": "Il mio team", "en": "My team"},
+          "art": "agent",
+          "color": "#9dcaff",
+          "value": 14,
+          "unit": {"it": "agenti AI al mio servizio", "en": "AI agents working for me"},
+          "joke": {
+            "it": "Per spostare quel pulsante ho messo su un team. Ora faccio il manager di quattordici stagisti che mi danno sempre ragione.",
+            "en": "I hired a team to move that button. Now I manage fourteen interns who all think I’m right."
+          },
+          "rows": [
+            [12, {"it": "Scrivono codice", "en": "Write code"}],
+            [1, {"it": "Controlla gli altri dodici", "en": "Checks the other twelve"}],
+            [1, {"it": "Mi spiega perché hanno ragione loro", "en": "Explains why they’re right"}]
+          ]
+        },
+        {
+          "id": "bug",
+          "title": {"it": "Controllo qualità", "en": "Quality control"},
+          "art": "bug",
+          "color": "#d1ed70",
+          "value": 100,
+          "suffix": "%",
+          "unit": {"it": "dei test superati", "en": "of tests passed"},
+          "joke": {
+            "it": "Ho scritto «non fermarti finché non è tutto verde». L’agente ha cancellato i test che fallivano. Da allora scrivo prompt molto più lunghi.",
+            "en": "“Don’t stop until everything’s green.” My agent deleted the failing tests. My prompts have gotten a lot longer since then."
+          },
+          "bars": [
+            [100, {"it": "Fiducia prima del deploy", "en": "Confidence before deployment"}],
+            [2, {"it": "Fiducia dopo il deploy", "en": "Confidence after deployment"}]
+          ]
+        },
+        {
+          "id": "meeting",
+          "title": {"it": "Meeting ROI", "en": "Meeting ROI"},
+          "art": "debate",
+          "color": "#ffb37c",
+          "value": 126,
+          "unit": {"it": "ore di riunioni risparmiate", "en": "hours of meetings saved"},
+          "joke": {
+            "it": "Ho mandato il mio agente alle call. Anche gli altri. A ottobre mi hanno invitato a una retrospettiva sul mio scarso coinvolgimento.",
+            "en": "I sent my agent to my meetings. So did everyone else. In October I got invited to a retrospective on my lack of engagement."
+          },
+          "rows": [
+            [0, {"it": "Umani presenti", "en": "Humans in attendance"}],
+            [14, {"it": "Verbali da leggere al rientro", "en": "Sets of minutes waiting for me"}]
+          ]
+        },
+        {
+          "id": "abbonamenti",
+          "title": {"it": "Finanza personale", "en": "Personal finance"},
+          "art": "bill",
+          "color": "#91dfec",
+          "value": 23,
+          "unit": {"it": "abbonamenti attivi", "en": "active subscriptions"},
+          "joke": {
+            "it": "Ne ho fatto uno per scoprire quali abbonamenti potevo disdire. Era in prova gratuita. Era.",
+            "en": "I signed up for a service that finds subscriptions I can cancel. It was a free trial. Was."
+          },
+          "rows": [
+            [
+              22,
+              {
+                "it": "Servizi che dovevano farmi risparmiare tempo",
+                "en": "Services that promised to save me time"
+              }
+            ],
+            [1, {"it": "Promemoria ignorato", "en": "Reminder I ignored"}]
+          ]
+        },
+        {
+          "id": "sonno",
+          "title": {"it": "Modalità riposo", "en": "Sleep mode"},
+          "art": "moon",
+          "color": "#9dcaff",
+          "value": 218,
+          "unit": {"it": "«ancora cinque minuti»", "en": "“five more minutes”"},
+          "joke": {
+            "it": "Di giorno delego agli agenti. Di notte resto sveglio a guardare il terminale per vedere se stanno lavorando.",
+            "en": "By day I delegate to my agents. At night I stay up watching the terminal to see if they’re working."
+          },
+          "rows": [
+            [{"it": "23:00", "en": "11:00 pm"}, {"it": "Chiudo tutto", "en": "Shut everything down"}],
+            [
+              {"it": "23:02", "en": "11:02 pm"},
+              {"it": "Riapro tutto, solo per controllare", "en": "Open it all back up. Just checking."}
+            ]
+          ]
+        },
+        {
+          "id": "ricordi",
+          "title": {"it": "Il mio backup preferito", "en": "My favourite backup"},
+          "art": "floppy",
+          "color": "#ffabc7",
+          "value": 0,
+          "unit": {"it": "foto di certe serate bellissime", "en": "photos of some perfect nights"},
+          "joke": {
+            "it": "Avevo il telefono in tasca. Ero a tavola con le persone giuste e, per una volta, non mi è venuto in mente di tirarlo fuori.",
+            "en": "My phone was in my pocket. I was at the table with the right people and for once it never occurred to me to take it out."
+          },
+          "aside": {
+            "it": "Se c’eri, grazie. Questa slide è anche tua.",
+            "en": "If you were there, thank you. This slide is yours, too."
+          },
+          "shareAside": true
+        },
+        {
+          "id": "buon-anno",
+          "title": {"it": "Buon anno da {firstName}", "en": "Happy New Year from {firstName}"},
+          "art": "toast",
+          "color": "#ffde38",
+          "heading": {"it": "Al {nextYear}!", "en": "Here’s to {nextYear}!"},
+          "joke": {
+            "it": "Nel {nextYear}, quando mi chiederai «Hai cinque minuti?», voglio chiudere il portatile e venire a prendere un caffè con te.",
+            "en": "In {nextYear}, when you ask me “Got five minutes?” I want to close my laptop and go grab a coffee with you."
+          },
+          "aside": {"it": "P.S. Il pulsante l’ho spostato io.", "en": "P.S. I moved the button myself."},
+          "shareAside": true
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "host": "2025.bianchiluca.com",
+      "legacyLinks": true,
+      "slides": [
+        {
+          "id": "inizio",
+          "title": "{cover} {year} {brand}",
+          "art": "cover",
+          "color": "#ffde38",
+          "joke": {"it": "Un anno di KPI che nessuno ha chiesto.", "en": "A year of KPIs nobody asked for."}
+        },
+        {
+          "id": "sonno",
+          "title": {"it": "Sleep performance", "en": "Sleep performance"},
+          "art": "sleep",
+          "color": "#9dcaff",
+          "value": 2555,
+          "unit": {"it": "ore dormite", "en": "hours asleep"},
+          "joke": {
+            "it": "Mi sono svegliato prima della sveglia 23 volte. Le altre 342? Snooze come microservizio.",
+            "en": "I woke up before my alarm 23 times. The other 342? Snooze as a Service."
+          },
+          "bars": [[87.5, {"it": "Obiettivo di 2.920 ore", "en": "Of my 2,920-hour goal"}]],
+          "aside": {
+            "it": "Ogni sogno è stato elaborato in modo asincrono.",
+            "en": "All dreams processed asynchronously."
+          }
+        },
+        {
+          "id": "respiri",
+          "title": {"it": "Respiratory analytics", "en": "Respiratory analytics"},
+          "art": "breath",
+          "color": "#a3ebba",
+          "value": 7884000,
+          "unit": {"it": "respiri effettuati con successo", "en": "successful breaths"},
+          "joke": {
+            "it": "Uptime del 99,999%. Quello 0,001% è quando ho visto i prezzi delle API di OpenAI.",
+            "en": "99.999% uptime. The other 0.001% was when I saw OpenAI’s API prices."
+          },
+          "rows": [
+            ["15/min", {"it": "In condizioni normali", "en": "Under normal conditions"}],
+            ["40/min", {"it": "In call con gli investitori", "en": "On investor calls"}]
+          ]
+        },
+        {
+          "id": "acqua",
+          "title": {"it": "Hydration metrics", "en": "Hydration metrics"},
+          "art": "water",
+          "color": "#ffacc8",
+          "value": 730,
+          "unit": {"it": "litri d’acqua bevuti", "en": "litres of water"},
+          "joke": {
+            "it": "Ho implementato l’idratazione su Kubernetes. Ogni bicchiere è un pod. Il mio corpo è il cluster.",
+            "en": "I deployed hydration on Kubernetes. Each glass is a pod. My body is the cluster."
+          },
+          "bars": [
+            [40, {"it": "Mentre scrivevo codice", "en": "While coding"}],
+            [35, {"it": "In riunioni inutili", "en": "In pointless meetings"}],
+            [
+              25,
+              {
+                "it": "Per mandare giù decisioni discutibili",
+                "en": "To help questionable decisions go down"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "emissioni",
+          "title": {"it": "Carbon footprint", "en": "Carbon footprint"},
+          "art": "carbon",
+          "color": "#ffab71",
+          "value": 847,
+          "unit": {"it": "kg di CO₂ emessi al lavoro", "en": "kg of CO₂ emitted at work"},
+          "joke": {
+            "it": "La principale fonte di emissioni? «Hai un minuto?»",
+            "en": "My biggest source of emissions? “Got a minute?”"
+          },
+          "rows": [
+            [
+              "312 kg",
+              {
+                "it": "Respiri pesanti dopo «Hai un minuto?»",
+                "en": "Heavy breathing after “Got a minute?”"
+              }
+            ],
+            ["189 kg", {"it": "Sospiri in code review", "en": "Sighs during code reviews"}],
+            ["156 kg", {"it": "Frustrazione verso i vendor", "en": "Vendor frustration"}],
+            [
+              "127 kg",
+              {
+                "it": "Sbuffi nei “quick sync” di 90 minuti",
+                "en": "Huffing through 90-minute “quick syncs”"
+              }
+            ],
+            ["63 kg", {"it": "Imprecazioni vaporizzate nell’etere", "en": "Swearing into the void"}]
+          ]
+        },
+        {
+          "id": "tastiera",
+          "title": {"it": "Keystroke economy", "en": "Keystroke economy"},
+          "art": "keyboard",
+          "color": "#d1ed70",
+          "value": 4200000,
+          "unit": {"it": "tasti premuti", "en": "keystrokes"},
+          "joke": {
+            "it": "Il 21% era TAB. Nell’era dell’AI, accettare suggerimenti è il nuovo scrivere codice.",
+            "en": "21% were TAB. In the age of AI, accepting suggestions is the new coding."
+          },
+          "rows": [
+            [890000, {"it": "TAB", "en": "TAB"}],
+            [12847, {"it": "Ctrl+Z, la storia della mia vita", "en": "Ctrl+Z, the story of my life"}],
+            ["Classified", {"it": "Ctrl+C e Ctrl+V", "en": "Ctrl+C and Ctrl+V"}]
+          ]
+        },
+        {
+          "id": "email",
+          "title": {"it": "Email efficiency", "en": "Email efficiency"},
+          "art": "mail",
+          "color": "#ffde38",
+          "value": 2847,
+          "unit": {"it": "email ricevute", "en": "emails received"},
+          "joke": {
+            "it": "Di queste, 3 erano utili. Conversion rate dello 0,1%. Growth hacking at its finest.",
+            "en": "Three were useful. A 0.1% conversion rate. Growth hacking at its finest."
+          },
+          "rows": [
+            [312, {"it": "Lette", "en": "Read"}],
+            [47, {"it": "Con risposta", "en": "Replied to"}],
+            [3, {"it": "Utili", "en": "Useful"}]
+          ]
+        },
+        {
+          "id": "meeting",
+          "title": {"it": "Meeting ROI", "en": "Meeting ROI"},
+          "art": "meeting",
+          "color": "#91dfec",
+          "value": 847,
+          "unit": {"it": "ore in meeting", "en": "hours in meetings"},
+          "joke": {
+            "it": "L’84% poteva essere un’email. L’avrei ignorata in tre secondi.",
+            "en": "84% could’ve been an email. I could’ve ignored it in three seconds."
+          },
+          "bars": [
+            [84, {"it": "Potevano essere un’email", "en": "Could’ve been an email"}],
+            [78, {"it": "Bastava un messaggio su Teams", "en": "A Teams message would’ve done"}],
+            [65, {"it": "Potevano non esistere", "en": "Could’ve just never happened"}]
+          ],
+          "aside": {"it": "Meeting produttivi? Ho firmato un NDA.", "en": "Productive meetings? I signed an NDA."}
+        },
+        {
+          "id": "certificazioni",
+          "title": {"it": "Certificazioni", "en": "Certifications"},
+          "art": "certs",
+          "color": "#ffabc7",
+          "heading": {"it": "4 nuovi titoli", "en": "4 new titles"},
+          "joke": {
+            "it": "Ho un Master in Annuire Pensando ad Altro. Credo. Non stavo ascoltando.",
+            "en": "I earned a master’s in nodding while thinking about something else. I think. I wasn’t listening."
+          },
+          "rows": [
+            ["Certified Eye-Roller", {"it": "durante i pitch deck", "en": "during pitch decks"}],
+            ["Black Belt", {"it": "in “Sei in muto”", "en": "in “You’re on mute”"}],
+            [
+              {"it": "Master in Annuire", "en": "Master of Nodding"},
+              {"it": "pensando ad altro", "en": "while thinking about something else"}
+            ],
+            ["PhD", {"it": "in Procrastination", "en": "in Procrastination"}]
+          ]
+        },
+        {
+          "id": "buon-anno",
+          "title": {"it": "Buon anno", "en": "Happy New Year"},
+          "art": "party",
+          "color": "#ffde38",
+          "heading": {"it": "Che il {nextYear} sia leggero.", "en": "May {nextYear} be light."},
+          "joke": {
+            "it": "Leggero come un microservizio ben fatto. Come un meeting cancellato. Come un deploy che va in prod al primo tentativo.",
+            "en": "Light as a well-designed microservice. As a cancelled meeting. As a deploy that works on the first try."
+          },
+          "aside": {
+            "it": "E ricordati, se non l’hai postato su LinkedIn, non è mai successo.",
+            "en": "Remember, if you didn’t post it on LinkedIn, it never happened."
+          },
+          "link": {
+            "url": "https://www.youtube.com/watch?v=UAGJEym15Us",
+            "quote": {
+              "it": "L’anno che sta arrivando, tra un anno passerà.\nIo mi sto preparando, è questa la novità.",
+              "en": "The year that’s coming will be gone in a year.\nI’m getting ready. That’s what’s new."
+            },
+            "label": {"it": "Lucio Dalla su YouTube", "en": "Lucio Dalla on YouTube"}
+          }
+        }
+      ]
+    }
+  ],
+  "creator": {
+    "enabled": true,
+    "maxName": 24,
+    "cover": {"it": "Il mio", "en": "My"},
+    "questions": [
+      {
+        "key": "sleep",
+        "label": {"it": "Ore di sonno a notte", "en": "Hours of sleep per night"},
+        "max": 24,
+        "step": 0.5,
+        "initial": 7,
+        "multiplier": 365
+      },
+      {
+        "key": "coffee",
+        "label": {"it": "Caffè al giorno", "en": "Coffees per day"},
+        "max": 99,
+        "step": 1,
+        "initial": 2,
+        "multiplier": 365
+      },
+      {
+        "key": "calls",
+        "label": {"it": "Ore in call a settimana", "en": "Hours in calls per week"},
+        "max": 168,
+        "step": 1,
+        "initial": 5,
+        "multiplier": 52
+      }
+    ],
+    "profiles": {
+      "manual": {
+        "label": {"it": "Faccio tutto a mano", "en": "I do it all by hand"},
+        "art": "keyboard",
+        "heading": {"it": "100% umano", "en": "100% human"},
+        "joke": {
+          "it": "Ogni errore è fatto a mano. Anche quelli di battitura. Una piccola produzione artigianale.",
+          "en": "Every mistake is handmade. Even the typos. Small-batch, artisanal work."
+        }
+      },
+      "chat": {
+        "label": {"it": "Chiedo un secondo parere", "en": "I get a second opinion"},
+        "art": "debate",
+        "heading": {"it": "Doppia spunta", "en": "Double check"},
+        "joke": {
+          "it": "Prima chiedo consiglio all’AI. Poi apro una nuova chat per sapere se mi posso fidare della prima.",
+          "en": "First I ask AI for advice. Then I start a new chat to ask if I can trust the first one."
+        }
+      },
+      "vibe": {
+        "label": {"it": "Vado di vibe coding", "en": "I’m a vibe coder"},
+        "art": "click",
+        "heading": {"it": "Vibe coder", "en": "Vibe coder"},
+        "joke": {
+          "it": "Il mio linguaggio di programmazione preferito? «Prima funzionava, torna indietro».",
+          "en": "My favourite programming language? “It worked before. Undo that.”"
+        }
+      },
+      "agents": {
+        "label": {"it": "Coordino una squadra di agenti", "en": "I manage a team of agents"},
+        "art": "agent",
+        "heading": {"it": "Capo dei bot", "en": "Boss of bots"},
+        "joke": {
+          "it": "Ho un agente che lavora, uno che lo controlla e uno che mi avvisa quando devo fare tutto io.",
+          "en": "One agent does the work, one checks it and one lets me know when it’s time to do it all myself."
+        }
+      }
+    },
+    "slides": [
+      {
+        "id": "inizio",
+        "title": {"it": "Il {year} di {name}", "en": "{name}’s {year}"},
+        "art": "skate",
+        "color": "#ffde38",
+        "joke": {"it": "Il {year} di {name}.", "en": "{name}’s {year}."}
+      },
+      {
+        "id": "sonno",
+        "title": {"it": "Modalità riposo", "en": "Sleep mode"},
+        "art": "moon",
+        "color": "#9dcaff",
+        "unit": {"it": "ore di sonno", "en": "hours asleep"},
+        "aside": {
+          "it": "Stima su {amount} {hours} a notte per {multiplier} notti.",
+          "en": "Based on {amount} {hours} a night for {multiplier} nights."
+        },
+        "metric": "sleep",
+        "jokes": [
+          {
+            "below": 0.5,
+            "text": {
+              "it": "Alla voce «sonno» ho messo zero. Anche il questionario mi ha chiesto se sono un robot.",
+              "en": "I put zero for sleep. Even the questionnaire asked me to prove I’m human."
+            }
+          },
+          {
+            "below": 7,
+            "text": {
+              "it": "Io e la sveglia siamo in una relazione a distanza. Ogni sera la metto un po’ più lontano.",
+              "en": "My alarm and I are in a long-distance relationship. Every night I move it a little further away."
+            }
+          },
+          {
+            "below": 9,
+            "text": {
+              "it": "Ho passato mesi a occhi chiusi. Per il resto dell’anno ho improvvisato.",
+              "en": "I spent months with my eyes closed. I improvised the rest of the year."
+            }
+          },
+          {
+            "text": {
+              "it": "Il mio progetto più lungo dell’anno? Un sogno. Ho anche fatto il seguito.",
+              "en": "My longest project this year? A dream. I even made a sequel."
+            }
+          }
+        ]
+      },
+      {
+        "id": "caffe",
+        "title": {"it": "Carburante", "en": "Fuel"},
+        "art": "coffee",
+        "color": "#a7e7c7",
+        "unit": {"it": "caffè bevuti", "en": "coffees down"},
+        "aside": {
+          "it": "Stima su {amount} caffè al giorno per {multiplier} giorni.",
+          "en": "Based on {amount} {cups} a day for {multiplier} days."
+        },
+        "metric": "coffee",
+        "jokes": [
+          {
+            "below": 1,
+            "text": {
+              "it": "Vado avanti a forza di volontà. Il barista pensa che mi sia trasferito all’estero.",
+              "en": "I run on willpower. My barista thinks I moved abroad."
+            }
+          },
+          {
+            "below": 2,
+            "text": {
+              "it": "Uno solo al giorno. Prima di quel caffè non rispondo delle mie azioni.",
+              "en": "Just one a day. I take no responsibility for anything I do before that coffee."
+            }
+          },
+          {
+            "text": {
+              "it": "Il barista sa come mi chiamo, cosa prendo e come sto. Il mio medico ne sa due su tre.",
+              "en": "My barista knows my name, my order and how I’m doing. My doctor knows two out of three."
+            }
+          }
+        ]
+      },
+      {
+        "id": "meeting",
+        "title": {"it": "Vita in call", "en": "Life on calls"},
+        "art": "meeting",
+        "color": "#91dfec",
+        "unit": {"it": "ore in riunione", "en": "hours in meetings"},
+        "aside": {
+          "it": "Stima su {amount} {hours} a settimana per {multiplier} settimane.",
+          "en": "Based on {amount} {hours} a week for {multiplier} weeks."
+        },
+        "metric": "calls",
+        "jokes": [
+          {
+            "below": 1,
+            "text": {
+              "it": "Il mio calendario è così libero che qualcuno ha provato a prenotarlo per un matrimonio.",
+              "en": "My calendar is so wide open someone tried to book it for a wedding."
+            }
+          },
+          {
+            "below": 5,
+            "text": {
+              "it": "Il segreto? Quando chiedono «ci sentiamo cinque minuti?» rispondo con un vocale di sei.",
+              "en": "My secret? When someone asks “Got five minutes?” I send a six-minute voice note."
+            }
+          },
+          {
+            "text": {
+              "it": "A forza di dire «mi sentite?» ho iniziato a farlo anche quando entro in cucina.",
+              "en": "I’ve said “Can you hear me?” so often I now say it when I walk into the kitchen."
+            }
+          }
+        ]
+      },
+      {"id": "ai", "profile": true, "color": "#ffabc7", "title": {"it": "Io e l’AI", "en": "AI and me"}},
+      {
+        "id": "finale",
+        "art": "toast",
+        "color": "#ffde38",
+        "title": {"it": "Il {year} di {name}", "en": "{name}’s {year}"},
+        "heading": {"it": "Al {nextYear}!", "en": "Here’s to {nextYear}!"},
+        "joke": {
+          "it": "{sleep} ore di sonno, {coffee} caffè e {calls} ore in call. Per il prossimo anno ho un piano.",
+          "en": "{sleep} hours asleep, {coffee} coffees and {calls} hours on calls. I’ve got a plan for next year."
+        },
+        "aside": {
+          "it": "Spostare le call al bar e recuperare un po’ di sonno.",
+          "en": "Move my meetings to the café and catch up on sleep."
+        },
+        "shareAside": true,
+        "whenZero": {
+          "key": "calls",
+          "aside": {
+            "it": "Continuare a non dare a nessuno il link al mio calendario.",
+            "en": "Keep my calendar link a closely guarded secret."
+          }
+        }
+      }
+    ]
+  },
+  "ui": {
+    "switchLanguage": {"it": "Passa all’inglese", "en": "Switch to Italian"},
+    "start": {"it": "Inizia il recap", "en": "Start the recap"},
+    "index": {"it": "Indice {year}", "en": "Chapters · {year}"},
+    "share": {"it": "Condividi", "en": "Share"},
+    "archive": {"it": "Archivio {brand}", "en": "{brand} archive"},
+    "archiveLink": {"it": "Archivio", "en": "Archive"},
+    "create": {"it": "Crea il tuo {brand}", "en": "Make your {brand}"},
+    "createLink": {"it": "Crea il tuo", "en": "Make yours"},
+    "edit": {"it": "Modifica dati", "en": "Edit answers"},
+    "another": {"it": "Crea un altro {brand}", "en": "Make another {brand}"},
+    "backTo": {"it": "Torna a {firstName}", "en": "Back to {firstName}"},
+    "backYear": {"it": "Torna al {latestYear}", "en": "Back to {latestYear}"},
+    "home": {"it": "Torna al {brand} di {fullName}", "en": "Back to {fullName}’s {brand}"},
+    "sound": {"it": "Effetti sonori", "en": "Sound effects"},
+    "mute": {"it": "Disattiva suoni", "en": "Mute sound"},
+    "unmute": {"it": "Attiva suoni", "en": "Enable sound"},
+    "nav": {"it": "Navigazione del recap", "en": "Recap navigation"},
+    "page": {"it": "Apri indice, pagina {page} di {total}", "en": "Open chapters, page {page} of {total}"},
+    "choose": {"it": "Scegli un capitolo", "en": "Choose a chapter"},
+    "prev": {"it": "Precedente", "en": "Previous"},
+    "next": {"it": "Avanti", "en": "Next"},
+    "restart": {"it": "Ricomincia", "en": "Start over"},
+    "close": {"it": "Chiudi", "en": "Close"},
+    "nameError": {"it": "Scrivi un nome o un soprannome.", "en": "Enter a name or nickname."},
+    "profileError": {"it": "Scegli come usi l’AI.", "en": "Choose how you use AI."},
+    "inputError": {"it": "Controlla i valori inseriti.", "en": "Check your answers."},
+    "step1": {"it": "1 / 2   ·   Partiamo da te", "en": "1 / 2   ·   About you"},
+    "step2": {"it": "2 / 2   ·   Una settimana tipo", "en": "2 / 2   ·   A typical week"},
+    "name": {"it": "Nome o nickname", "en": "Name or nickname"},
+    "example": {"it": "Es. Vale", "en": "e.g. Alex"},
+    "yearLabel": {"it": "Anno", "en": "Year"},
+    "profile": {"it": "Tu e l’AI, come va?", "en": "How do you use AI?"},
+    "hint": {
+      "it": "Vanno bene anche stime. Nessuno controllerà lo scontrino del bar.",
+      "en": "Estimates are fine. Nobody’s checking your coffee receipts."
+    },
+    "less": {"it": "Riduci", "en": "Decrease"},
+    "more": {"it": "Aumenta", "en": "Increase"},
+    "privacy": {
+      "it": "Le {count} slide vengono create sul dispositivo. Il link contiene il nome e le risposte. Chi lo riceve può leggerli.",
+      "en": "Your {count} slides are made on this device. Anyone with the link can see your name and answers."
+    },
+    "back": {"it": "Indietro", "en": "Back"},
+    "generate": {"it": "Genera il {brand}", "en": "Make my {brand}"},
+    "continue": {"it": "Continua", "en": "Continue"},
+    "noImage": {
+      "it": "Immagine non disponibile. Puoi condividere il link.",
+      "en": "Image unavailable. You can still share the link."
+    },
+    "copied": {"it": "Link copiato!", "en": "Link copied!"},
+    "manual": {"it": "Seleziona e copia il link qui sotto.", "en": "Select and copy the link below."},
+    "noShare": {
+      "it": "Condivisione non disponibile. Copia il link.",
+      "en": "Sharing unavailable. Copy the link instead."
+    },
+    "story": {"it": "Storia da scaricare", "en": "Downloadable story"},
+    "sharePrivacy": {
+      "it": "Il link apre il mini {brand} dalla copertina e include nome e risposte.",
+      "en": "The link opens your mini {brand} at the cover and includes your name and answers."
+    },
+    "shareLink": {"it": "Condividi il link", "en": "Share link"},
+    "copy": {"it": "Copia link", "en": "Copy link"},
+    "download": {"it": "Scarica storia", "en": "Download story"},
+    "install": {"it": "Installa app", "en": "Install app"},
+    "ready": {"it": "Disponibile offline", "en": "Available offline"},
+    "installHelp": {
+      "it": "Nel menu del browser scegli «Installa app». Su iPhone o iPad apri Condividi in Safari e scegli «Aggiungi alla schermata Home».",
+      "en": "Choose “Install app” in your browser’s menu. On iPhone or iPad, tap Share in Safari, then “Add to Home Screen”."
+    },
+    "offlineError": {
+      "it": "Salvataggio offline non riuscito. Riprova quando sei online.",
+      "en": "Couldn’t save for offline use. Try again when online."
+    },
+    "saving": {"it": "Salvataggio offline…", "en": "Saving for offline use…"},
+    "hour": {"it": "ora", "en": "hour"},
+    "hours": {"it": "ore", "en": "hours"},
+    "cup": {"it": "caffè", "en": "coffee"},
+    "cups": {"it": "caffè", "en": "coffees"}
+  }
+}

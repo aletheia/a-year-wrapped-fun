@@ -108,6 +108,8 @@ h1, h2, .year { font-family: Anton, Impact, sans-serif; font-weight: 400; text-t
 }
 .cover h1 > span:not(.year) { display: block; animation: rise .55s both cubic-bezier(.2,.9,.3,1) }
 .cover h1 > span:last-child { animation-delay: .06s }
+.cover h1 > span:first-child { height: .96em; display: flex; align-items: center }
+.cover h1 b { display: inline-block; flex-shrink: 0; font-weight: inherit; letter-spacing: -.02em; white-space: nowrap }
 .year {
   position: absolute;
   top: -.015em;
@@ -292,7 +294,7 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
     justify-items: center;
     text-align: center;
   }
-  .cover h1 { width: max-content; font-size: min(26cqw, 12.2dvh); margin: 0 .11em 0 0 }
+  .cover h1 { width: 3.5em; font-size: min(26cqw, 12.2dvh); margin: 0 .11em 0 0 }
   .art, .chapter .art { grid-area: auto; margin: 0; justify-self: center }
   .art { width: min(88cqw, 37dvh); margin: 1.7dvh 0 }
   .intro p { font-size: clamp(15px, 4.5cqw, 24px); margin: 0 0 2.1dvh }
@@ -315,8 +317,6 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
   .party .art, .carbon .art { width: min(54cqw, 21dvh) }
 }
 @media (max-width: 365px) {
-  .share { font-size: 0; gap: 0; padding: 0; width: 44px }
-  .share svg { width: 21px }
   .panel { padding: 16px }
   .chapter-link { gap: 8px; font-size: 14px }
   nav { gap: 7px }
@@ -348,7 +348,7 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
 @media (orientation: portrait) and (max-height: 645px) {
   .wrap { --edge: 10px }
   main { padding: 8px 0 }
-  .art { width: 35dvh }
+  .art { width: 33dvh }
   .chapter { gap: 1.2dvh }
   .chapter .art { width: 21dvh }
   .carbon .art, .party .art { width: 15dvh }
@@ -408,7 +408,7 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
 .archive-list img { width: 100%; height: auto }
 .archive-list b { display: block; font: 400 40px Anton }
 .archive-list button:hover { background: var(--pink) }
-.archive-list [aria-current] { background: #ffde38 }
+.archive-list [aria-current] { background: var(--background) }
 
 /* Mini Wrapped creator */
 .panel-create, .panel-edit { width: min(475px, 94vw) }
@@ -456,7 +456,7 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
 .profile + .profile { margin-top: 8px }
 .profile input { flex-shrink: 0; width: 18px; height: 18px; margin: 0 0 0 auto }
 .profile:hover { background: #ffeab1 }
-.creator .profile:has(:checked) { background: #ffde38; box-shadow: 2px 2px }
+.creator .profile:has(:checked) { background: var(--background); box-shadow: 2px 2px }
 .quantity, .quantity div { display: flex; align-items: center }
 .quantity { justify-content: space-between; gap: 8px }
 .quantity div { border: 1.8px solid; background: #fffaf0; border-radius: 100px }
@@ -510,6 +510,7 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
 }
 .brand, .brand span { min-width: 0 }
 .brand span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.wrap:not(.personal) .brand span { white-space: normal; text-align: left; line-height: 1.08 }
 .brand img, header .circle, header .share { flex-shrink: 0 }
 .personal .intro { min-width: 0; max-width: 100% }
 .party .ending .action { height: 44px; font-size: 15px }
@@ -535,4 +536,32 @@ button:enabled:active, .action:active { transform: translateY(2px); box-shadow: 
 }
 @media (max-height: 580px) and (orientation: landscape) {
   .personal .cover .art { width: 66% }
+}
+
+.language { font-size: 15px; font-weight: 850 }
+.panel-heading { gap: 8px }
+.panel-heading h2 { margin-right: auto; line-height: 1.08; font-size: clamp(24px, 7vw, 35px) }
+.song q { white-space: pre-line }
+.install {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 14px;
+  border-top: 1px solid;
+  font-size: 14px;
+  font-weight: 650;
+}
+.install .share { height: 44px; font-size: 15px; padding: 0 14px }
+.install p { flex-basis: 100% }
+@media (max-width: 480px) {
+  header .share { font-size: 0; gap: 0; padding: 0; width: 44px }
+  header .share svg { width: 21px }
+  .install { justify-content: center }
+}
+@media (max-width: 345px) {
+  header { gap: 5px }
+  .brand { font-size: 16px }
 }

@@ -1,44 +1,37 @@
-import sharp from 'sharp';
-import { fileURLToPath } from 'url';
-import { dirname, join } from 'path';
-import { mkdirSync, existsSync } from 'fs';
+import sharp from 'sharp'
+import { writeFile } from 'node:fs/promises'
+import { templates } from '../src/template.js'
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const publicDir = join(__dirname, '..', 'public');
-
-// Ensure public directory exists
-if (!existsSync(publicDir)) {
-  mkdirSync(publicDir, { recursive: true });
-}
-
-// Icon sizes to generate
+const { icon, theme } = templates.it.app
 const sizes = [
-  { name: 'icon-192.png', size: 192 },
-  { name: 'icon-512.png', size: 512 },
-  { name: 'apple-touch-icon.png', size: 180 },
-  { name: 'favicon-32.png', size: 32 },
-  { name: 'favicon-16.png', size: 16 },
-];
+  ['icon-192.png', 192, 16],
+  ['icon-512.png', 512, 42],
+  ['icon-maskable.png', 512, 72],
+  ['apple-touch-icon.png', 180, 15],
+  ['favicon-32.png', 32, 0],
+  ['favicon-16.png', 16, 0],
+]
 
-const svgPath = join(publicDir, 'favicon.svg');
-
-async function generateIcons() {
-  console.log('Generating icons from favicon.svg...');
-
-  for (const { name, size } of sizes) {
-    const outputPath = join(publicDir, name);
-
-    await sharp(svgPath)
-      .resize(size, size)
-      .png()
-      .toFile(outputPath);
-
-    console.log(`  ✓ ${name} (${size}x${size})`);
+for (const [file, size, pad] of sizes) {
+  const image = sharp('public' + icon, { density: 450 }).resize(size - 2 * pad, size - 2 * pad)
+  if (pad) {
+    const background = theme.background
+    image.flatten({ background }).extend({ top: pad, bottom: pad, left: pad, right: pad, background })
   }
-
-  console.log('\nAll icons generated successfully!');
+  await image.png().toFile('public/' + file)
 }
 
-generateIcons().catch(console.error);
+for (const { app, language, editions } of Object.values(templates)) {
+  const manifest = {
+    id: '/', start_url: '/', scope: '/', display: 'standalone',
+    lang: language, name: editions[0].slides[0].title, short_name: app.shortName,
+    description: app.description, background_color: theme.background, theme_color: theme.background,
+    categories: ['entertainment', 'lifestyle'],
+    icons: sizes.filter(([file]) => file.startsWith('icon-')).map(([file, size]) => ({
+      src: '/' + file, sizes: size + 'x' + size, type: 'image/png',
+      purpose: file === 'icon-maskable.png' ? 'maskable' : 'any',
+    })),
+  }
+  const file = language === 'it' ? 'manifest.json' : 'manifest.en.json'
+  await writeFile('public/' + file, JSON.stringify(manifest, null, 2) + '\n')
+}
