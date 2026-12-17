@@ -1,4 +1,6 @@
 const icons = {
+  pause: 'M6 4h3v16H6zM15 4h3v16h-3z',
+  play: 'M6 3l14 9-14 9z',
   arrow: 'M3 12h18m-8-8 8 8-8 8',
   replay: 'M3 10a9 9 0 1 1 2 8M3 4v6h6',
   share: 'M12 15V2m-5 5 5-5 5 5M4 11v9q0 1 1 1h14q1 0 1-1v-9',
