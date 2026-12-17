@@ -13,6 +13,7 @@
     },
     "theme": {"ink": "#100e0b", "cream": "#fff3d9", "pink": "#ff80a8", "background": "#ffde38"},
     "defaultLanguage": "en",
+    "autoplay": {"enabled": true, "delayMs": 3500},
     "notes": [262, 330, 392, 523, 440, 392, 330, 294, 392, 523],
     "socialAlt": {
       "it": "{firstName}’s {brand} {year}, un computer sullo skateboard con un caffè",
@@ -619,6 +620,8 @@
     "choose": {"it": "Scegli un capitolo", "en": "Choose a chapter"},
     "prev": {"it": "Precedente", "en": "Previous"},
     "next": {"it": "Avanti", "en": "Next"},
+    "pause": {"it": "Pausa scorrimento automatico", "en": "Pause autoplay"},
+    "play": {"it": "Attiva scorrimento automatico", "en": "Enable autoplay"},
     "restart": {"it": "Ricomincia", "en": "Start over"},
     "close": {"it": "Chiudi", "en": "Close"},
     "nameError": {"it": "Scrivi un nome o un soprannome.", "en": "Enter a name or nickname."},

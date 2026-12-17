@@ -26,6 +26,8 @@ function validateDeck(slides, label) {
 
 for (const { app, creator, editions, language } of Object.values(templates)) {
   assert(Object.hasOwn(templates, app.defaultLanguage), 'Invalid default language')
+  assert(typeof app.autoplay.enabled === 'boolean' && Number.isInteger(app.autoplay.delayMs)
+    && app.autoplay.delayMs > 0, 'Invalid autoplay settings')
   assert(existsSync('public' + app.socialImage), 'Missing social image ' + app.socialImage)
   unique(editions.map(item => item.year), 'edition year')
   for (const { year, slides } of editions) {

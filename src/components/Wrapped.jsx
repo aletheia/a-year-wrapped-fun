@@ -10,11 +10,18 @@ import './Wrapped.css'
 const pad = number => String(number).padStart(2, '0')
 const currentPage = language => readLocation(location.hash, location.hostname, language)
 const languageKey = 'wrapped.language'
+const autoplayKey = 'wrapped.autoplay'
+
+function preference(key) {
+  try { return localStorage.getItem(key) } catch { return null }
+}
+
+function remember(key, value) {
+  try { localStorage.setItem(key, value) } catch { /* Keep the choice in memory. */ }
+}
 
 function initialLanguage() {
-  let saved
-  try { saved = localStorage.getItem(languageKey) } catch { /* Storage is optional. */ }
-  return languageFor(navigator.languages?.length ? navigator.languages : [navigator.language], saved)
+  return languageFor(navigator.languages?.length ? navigator.languages : [navigator.language], preference(languageKey))
 }
 
 function LanguageButton({ language, onChange }) {
@@ -155,12 +162,19 @@ export default function Wrapped() {
   const last = slides.length - 1
   const [panel, setPanel] = useState(null)
   const [sound, setSound] = useState(false)
+  const [autoplay, setAutoplay] = useState(() => {
+    const saved = preference(autoplayKey)
+    return saved === null ? app.autoplay.enabled : saved === 'true'
+  })
+  const [visible, setVisible] = useState(() => !document.hidden)
+  const playing = autoplay && visible && !panel && index < last
+  const playbackLabel = autoplay ? ui.pause : ui.play
   const audio = useRef(null)
   const dialog = useRef(null)
   const slide = slides[index]
 
   function switchLanguage(next) {
-    try { localStorage.setItem(languageKey, next) } catch { /* Keep the choice in memory. */ }
+    remember(languageKey, next)
     setLanguage(next)
     setPage(currentPage(next))
   }
@@ -216,6 +230,20 @@ export default function Wrapped() {
   }, [language])
 
   useEffect(() => () => { audio.current?.close() }, [])
+
+  useEffect(() => {
+    const sync = () => setVisible(!document.hidden)
+    document.addEventListener('visibilitychange', sync)
+    return () => document.removeEventListener('visibilitychange', sync)
+  }, [])
+
+  useEffect(() => {
+    if (!playing) return
+    const timer = setTimeout(() => {
+      if (!document.hidden && !dialog.current.open) go(index + 1)
+    }, app.autoplay.delayMs)
+    return () => clearTimeout(timer)
+  }, [playing, index, deck, sound, app.autoplay.delayMs])
 
   const lastWheel = useRef(-Infinity)
   useEffect(() => {
@@ -279,7 +307,7 @@ export default function Wrapped() {
         </button>
       </header>
 
-      <main aria-live="polite" aria-atomic="true">
+      <main aria-live={playing ? 'off' : 'polite'} aria-atomic="true">
         {index === 0 ? <Cover template={template} key={slides[0].title} deck={deck} start={() => go(1)} /> : (
           <Chapter language={language} key={year + slide.id} slide={slide}>
             {index === last && (
@@ -319,6 +347,22 @@ export default function Wrapped() {
           {slides.map(({ id }, i) => <span key={id} className={i <= index ? 'read' : ''} />)}
         </button>
         <div className="arrows">
+          {index < last && (
+            <button className="circle autoplay" aria-label={playbackLabel} title={playbackLabel}
+              onClick={() => {
+                remember(autoplayKey, String(!autoplay))
+                setAutoplay(!autoplay)
+              }}>
+              <Icon name={autoplay ? 'pause' : 'play'} />
+              {playing && (
+                <svg className="countdown" aria-hidden="true" viewBox="0 0 48 48"
+                  key={[year, slide.id, language, sound].join('-')}>
+                  <circle cx="24" cy="24" r="18" pathLength="1"
+                    style={{ animationDuration: app.autoplay.delayMs + 'ms' }} />
+                </svg>
+              )}
+            </button>
+          )}
           <button className="circle prev" disabled={!index} aria-label={ui.prev} onClick={() => go(index - 1)}>
             <Icon name="arrow" />
           </button>

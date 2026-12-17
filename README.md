@@ -33,6 +33,7 @@ Il contenuto del sito è in [src/recap.json](src/recap.json). Il file viene inco
 - Per una slide testuale sostituisci `value` e `unit` con `heading`. I numeri sono formattati automaticamente. Puoi aggiungere `suffix`, righe `rows`, percentuali `bars` da 0 a 100, una chiusa `aside` e un `link` con `url`, `label` e una `quote` facoltativa. Con `shareAside` la chiusa finisce anche nel PNG.
 - `art` indica il nome senza estensione di un WebP in `public/art/`. Per usare una nuova illustrazione aggiungila in quella cartella. Per cambiare l’icona imposta `app.icon` sul percorso di un SVG in `public/`, ad esempio `/favicon.svg`. Sostituisci anche `app.socialImage` con un’immagine da 1200 × 630 e aggiorna `socialAlt`. L’anteprima social statica usa l’italiano.
 - I colori comuni sono in `app.theme`. Imposta `app.notes` a `[]` per togliere il suono. La sequenza di frequenze si ripete se le slide sono più numerose.
+- In `app.autoplay`, `enabled` imposta la modalità iniziale e `delayMs` la durata di ogni slide in millisecondi (3500 per 3,5 secondi). Il pulsante accanto alle frecce memorizza la scelta sul dispositivo. Lo scorrimento si sospende quando apri un pannello o cambi scheda e si ferma sul finale.
 
 ### Mini Wrapped
 
