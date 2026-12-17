@@ -1,1 +1,18 @@
-<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><linearGradient id="a" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0" stop-color="#0a0a0f"/><stop offset=".5" stop-color="#1a1a2e"/><stop offset="1" stop-color="#16213e"/></linearGradient><linearGradient id="b" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0" stop-color="#00f5d4"/><stop offset=".5" stop-color="#f72585"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient><linearGradient id="c" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0" stop-color="#fee440"/><stop offset="1" stop-color="#ff6b35"/></linearGradient><rect fill="url(#a)" height="512" rx="96" width="512"/><circle cx="256" cy="256" fill="none" opacity=".3" r="200" stroke="url(#b)" stroke-width="4"/><circle cx="256" cy="256" fill="none" opacity=".5" r="160" stroke="url(#b)" stroke-width="2"/><text fill="url(#c)" font-family="system-ui, -apple-system, sans-serif" font-size="200" font-weight="900" text-anchor="middle" x="256" y="310">25</text><circle cx="120" cy="140" fill="#00f5d4" r="8"/><circle cx="392" cy="140" fill="#f72585" r="6"/><circle cx="100" cy="372" fill="#fee440" r="5"/><circle cx="412" cy="372" fill="#7b2cbf" r="7"/><rect fill="url(#b)" height="32" opacity=".8" rx="16" width="200" x="156" y="90"/><text fill="#0a0a0f" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="256" y="113">WRAPPED</text></svg>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <g transform="rotate(-13 50 50)">
+    <g fill="#100e0b">
+      <circle cx="50" cy="50" r="36"/>
+      <rect x="37" y="1" width="26" height="98" rx="13"/>
+      <rect x="37" y="1" width="26" height="98" rx="13" transform="rotate(30 50 50)"/>
+      <rect x="37" y="1" width="26" height="98" rx="13" transform="rotate(60 50 50)"/>
+      <rect x="37" y="1" width="26" height="98" rx="13" transform="rotate(90 50 50)"/>
+      <rect x="37" y="1" width="26" height="98" rx="13" transform="rotate(120 50 50)"/>
+      <rect x="37" y="1" width="26" height="98" rx="13" transform="rotate(150 50 50)"/>
+    </g>
+    <g fill="#ffde38">
+      <ellipse cx="41" cy="40" rx="4" ry="9"/>
+      <ellipse cx="59" cy="40" rx="4" ry="9"/>
+    </g>
+    <path d="M29 54C36 75 64 75 71 54" stroke="#ffde38" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
