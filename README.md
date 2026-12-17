@@ -7,7 +7,7 @@ Il contenuto del sito è in [src/recap.json](src/recap.json). Il file viene inco
 1. Conserva una copia del JSON originale. In `app` cambia `firstName`, `lastName`, `brand`, `cover`, `description` e l’anteprima social. Il nome sulla copertina si ridimensiona per lasciar spazio all’anno.
 2. Metti l’edizione da aprire per prima in cima a `editions`. Ogni anno è un numero univoco. Le altre edizioni compaiono nell’archivio. Con una sola edizione il pulsante dell’archivio scompare.
 3. Per ogni edizione scegli le slide nell’ordine di lettura. La prima è la copertina, l’ultima ospita le azioni finali. Usa almeno due slide. Tieni stabili gli `id` per conservare i link come `#2026/caffe`. Il campo facoltativo `host` imposta un dominio dedicato e `legacyLinks` abilita i vecchi link senza anno.
-4. Adatta `creator` oppure imposta `creator.enabled` a `false` per nascondere il generatore. Le etichette dei pulsanti e i messaggi sono in `ui`.
+4. Imposta `creator.showCreateButton` a `true` per mostrare «Crea il tuo». Con `false` i mini Wrapped già condivisi restano accessibili. Per disattivare anche i link personali imposta `creator.enabled` a `false`. Le etichette dei pulsanti e i messaggi sono in `ui`.
 5. Esegui `npm run build` per controllare i dati e generare il sito in `dist/`. Il comando rigenera manifest, icone e cache offline. Pubblica la cartella alla radice di un dominio HTTPS.
 
 ### Esempio di slide

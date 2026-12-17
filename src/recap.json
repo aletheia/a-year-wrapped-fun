@@ -389,6 +389,7 @@
   ],
   "creator": {
     "enabled": true,
+    "showCreateButton": false,
     "maxName": 24,
     "cover": {"it": "Il mio", "en": "My"},
     "questions": [

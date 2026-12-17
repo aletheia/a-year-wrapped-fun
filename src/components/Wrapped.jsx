@@ -157,6 +157,7 @@ export default function Wrapped() {
   const [language, setLanguage] = useState(initialLanguage)
   const template = templates[language]
   const { app, editions, ui, creator } = template
+  const canCreate = creator.enabled && creator.showCreateButton !== false
   const [{ deck, index }, setPage] = useState(() => currentPage(language))
   const { slides, year, answers } = deck
   const last = slides.length - 1
@@ -316,15 +317,15 @@ export default function Wrapped() {
                   <>
                     <button className="action" onClick={() => openPanel('share')}>{ui.share} <Icon name="share" /></button>
                     <button className="share" onClick={() => openPanel('edit')}><Icon name="edit" /> {ui.edit}</button>
-                    <button className="text-button" onClick={() => openPanel('create')}>{ui.another}</button>
+                    {canCreate && <button className="text-button" onClick={() => openPanel('create')}>{ui.another}</button>}
                     <button className="text-button" onClick={() => changeDeck(editions[0])}>{ui.backTo}</button>
                   </>
                 ) : deck !== editions[0] ? (
                   <button className="action" onClick={() => changeDeck(editions[0])}>{ui.backYear} <Icon name="arrow" /></button>
                 ) : (
                   <>
-                    {creator.enabled && <button className="action" onClick={() => openPanel('create')}>{ui.create} <Icon name="arrow" /></button>}
-                    {editions.length > 1 && <button className="share" onClick={() => openPanel('archive')}><Icon name="archive" /> {ui.archive}</button>}
+                    {canCreate && <button className="action" onClick={() => openPanel('create')}>{ui.create} <Icon name="arrow" /></button>}
+                    {editions.length > 1 && <button className={canCreate ? 'share' : 'action'} onClick={() => openPanel('archive')}><Icon name="archive" /> {ui.archive}</button>}
                   </>
                 )}
               </div>
@@ -392,7 +393,7 @@ export default function Wrapped() {
           {panel === 'index' && (
             <div className="index-links">
               {editions.length > 1 && <button onClick={() => openPanel('archive')}><Icon name="archive" /> {ui.archiveLink}</button>}
-              {creator.enabled && <button onClick={() => openPanel(answers ? 'edit' : 'create')}><Icon name="edit" /> {answers ? ui.edit : ui.createLink}</button>}
+              {(answers || canCreate) && <button onClick={() => openPanel(answers ? 'edit' : 'create')}><Icon name="edit" /> {answers ? ui.edit : ui.createLink}</button>}
             </div>
           )}
           {(panel === 'index' || panel === 'share') && <InstallApp ui={ui} />}
