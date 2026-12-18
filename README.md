@@ -47,4 +47,6 @@ Con Node.js 22.12 o successivo esegui `npm ci`, poi `npm run dev` per modificare
 
 Per provare l’installazione usa `npm run build` seguito da `npm run preview`. Apri il sito online, entra in **Condividi** o nell’indice e attendi **Disponibile offline**. Da qui puoi selezionare **Installa app**. Su iPhone e iPad usa **Condividi** in Safari e **Aggiungi alla schermata Home**.
 
-Prova a disattivare la rete e ricaricare. Le slide, le illustrazioni, i font, il generatore e i PNG sono locali. I link esterni richiedono la rete. Dopo un aggiornamento chiudi tutte le finestre del recap e riaprilo per usare la nuova cache.
+Prova a disattivare la rete e ricaricare. Le slide, le illustrazioni, i font, il generatore e i PNG sono locali. I link esterni richiedono la rete.
+
+Il sito controlla gli aggiornamenti all’apertura, quando torni sulla scheda o torna la connessione e ogni minuto mentre la pagina è visibile. Se cambia il contenuto della build, scarica prima tutti i file della nuova versione. Poi aggiorna le schede aperte sulla stessa slide, mantenendo le preferenze di lingua e riproduzione automatica. Se il download fallisce, resta disponibile la versione precedente e il sito riprova al controllo successivo.
