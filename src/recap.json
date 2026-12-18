@@ -8,8 +8,8 @@
     "icon": "/favicon.svg",
     "socialImage": "/wrapped-2026.png",
     "description": {
-      "it": "Il {year} di {fullName}. 1.095 caffè, 14 agenti AI e un pulsante da spostare di due pixel.",
-      "en": "{fullName}’s {year}. 1,095 coffees, 14 AI agents and a button that needed moving two pixels."
+      "it": "Il {year} di {fullName}. 1.095 caffè, 34 agenti AI e un pulsante da spostare di due pixel.",
+      "en": "{fullName}’s {year}. 1,095 coffees, 34 AI agents and a button that needed moving two pixels."
     },
     "theme": {"ink": "#100e0b", "cream": "#fff3d9", "pink": "#ff80a8", "background": "#ffde38"},
     "defaultLanguage": "en",
@@ -72,15 +72,15 @@
           "title": {"it": "Il mio team", "en": "My team"},
           "art": "agent",
           "color": "#9dcaff",
-          "value": 14,
+          "value": 34,
           "unit": {"it": "agenti AI al mio servizio", "en": "AI agents working for me"},
           "joke": {
-            "it": "Per spostare quel pulsante ho messo su un team. Ora faccio il manager di quattordici stagisti che mi danno sempre ragione.",
-            "en": "I hired a team to move that button. Now I manage fourteen interns who all think I’m right."
+            "it": "Per spostare quel pulsante ho messo su un team. Ora faccio il manager di trentaquattro stagisti che mi danno sempre ragione.",
+            "en": "I hired a team to move that button. Now I manage thirty-four interns who all think I’m right."
           },
           "rows": [
-            [12, {"it": "Scrivono codice", "en": "Write code"}],
-            [1, {"it": "Controlla gli altri dodici", "en": "Checks the other twelve"}],
+            [32, {"it": "Scrivono codice", "en": "Write code"}],
+            [1, {"it": "Controlla gli altri trentadue", "en": "Checks the other thirty-two"}],
             [1, {"it": "Mi spiega perché hanno ragione loro", "en": "Explains why they’re right"}]
           ]
         },
